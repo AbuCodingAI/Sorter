@@ -33,7 +33,7 @@
 
 ```bash
 # Clone or download the repository
-git clone https://github.com/your-repo/Sorter.git
+git clone https://github.com/AbuCodingAI/Sorter.git
 cd Sorter
 
 # Install dependencies
